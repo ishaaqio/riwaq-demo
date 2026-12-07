@@ -1147,6 +1147,7 @@ lucide-react/dist/esm/icons/cloud.js:
 lucide-react/dist/esm/icons/contact-round.js:
 lucide-react/dist/esm/icons/earth.js:
 lucide-react/dist/esm/icons/file-down.js:
+lucide-react/dist/esm/icons/file-spreadsheet.js:
 lucide-react/dist/esm/icons/files.js:
 lucide-react/dist/esm/icons/hand-heart.js:
 lucide-react/dist/esm/icons/heart-handshake.js:
@@ -1159,6 +1160,7 @@ lucide-react/dist/esm/icons/menu.js:
 lucide-react/dist/esm/icons/panel-right-close.js:
 lucide-react/dist/esm/icons/panel-right-open.js:
 lucide-react/dist/esm/icons/pin.js:
+lucide-react/dist/esm/icons/plug.js:
 lucide-react/dist/esm/icons/printer.js:
 lucide-react/dist/esm/icons/receipt-text.js:
 lucide-react/dist/esm/icons/search-x.js:
