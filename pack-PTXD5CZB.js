@@ -1,0 +1,1 @@
+import{a as o}from"./pack-KTOXTJMB.js";import{d as e}from"./pack-TA6K7CIT.js";var t=e(o()),r=(0,t.createContext)(null);function i(){let n=(0,t.useContext)(r);if(!n)throw Error("Missing school context");return n}export{r as a,i as b};
