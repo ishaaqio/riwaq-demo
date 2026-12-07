@@ -325,91 +325,6 @@ react-dom/cjs/react-dom-client.production.js:
    * LICENSE file in the root directory of this source tree.
    */
 
-@antv/g-math/dist/index.esm.js:
-  /*!
-   * @antv/g-math
-   * @description Geometry util
-   * @version 3.1.0
-   * @date 12/22/2025, 3:02:36 AM
-   * @author AntVis
-   * @docs https://g.antv.antgroup.com/
-   */
-
-@babel/runtime/helpers/esm/regenerator.js:
-  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */
-
-@antv/g-lite/dist/index.esm.js:
-  /*!
-   * @antv/g-lite
-   * @description A core module for rendering engine implements DOM API.
-   * @version 2.7.3
-   * @date 12/1/2026, 12:41:15 PM
-   * @author AntVis
-   * @docs https://g.antv.antgroup.com/
-   */
-
-html2canvas/dist/html2canvas.js:
-  /*!
-   * html2canvas 1.4.1 <https://html2canvas.hertzen.com>
-   * Copyright (c) 2022 Niklas von Hertzen <https://hertzen.com>
-   * Released under MIT License
-   */
-  /*! *****************************************************************************
-      Copyright (c) Microsoft Corporation.
-  
-      Permission to use, copy, modify, and/or distribute this software for any
-      purpose with or without fee is hereby granted.
-  
-      THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-      REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
-      AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-      INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
-      LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
-      OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
-      PERFORMANCE OF THIS SOFTWARE.
-      ***************************************************************************** */
-
-@antv/g/dist/index.esm.js:
-  /*!
-   * @antv/g
-   * @description A core module for rendering engine implements DOM API.
-   * @version 6.3.4
-   * @date 12/1/2026, 12:41:27 PM
-   * @author AntVis
-   * @docs https://g.antv.antgroup.com/
-   */
-
-@antv/g-canvas/dist/index.esm.js:
-  /*!
-   * @antv/g-canvas
-   * @description A renderer implemented by Canvas 2D API
-   * @version 2.2.3
-   * @date 12/1/2026, 12:41:37 PM
-   * @author AntVis
-   * @docs https://g.antv.antgroup.com/
-   */
-
-@antv/g-plugin-dragndrop/dist/index.esm.js:
-  /*!
-   * @antv/g-plugin-dragndrop
-   * @description A G plugin for Drag n Drop implemented with PointerEvents
-   * @version 2.1.4
-   * @date 12/1/2026, 12:42:11 PM
-   * @author AntVis
-   * @docs https://g.antv.antgroup.com/
-   */
-
-@antv/gpt-vis/dist/esm/vis-wrapper/index.js:
-@antv/gpt-vis/dist/esm/vis/indented-tree/index.js:
-  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
-
-comlink/dist/esm/comlink.js:
-  /**
-   * @license
-   * Copyright 2019 Google LLC
-   * SPDX-License-Identifier: Apache-2.0
-   */
-
 react/cjs/react-jsx-runtime.production.js:
   /**
    * @license React
@@ -419,62 +334,6 @@ react/cjs/react-jsx-runtime.production.js:
    *
    * This source code is licensed under the MIT license found in the
    * LICENSE file in the root directory of this source tree.
-   */
-
-jszip/dist/jszip.min.js:
-  /*!
-  
-  JSZip v3.10.2 - A JavaScript class for generating and reading zip files
-  <http://stuartk.com/jszip>
-  
-  (c) 2009-2016 Stuart Knightley <stuart [at] stuartk.com>
-  Dual licenced under the MIT license or GPLv3. See https://raw.github.com/Stuk/jszip/main/LICENSE.markdown.
-  
-  JSZip uses the library pako released under the MIT license :
-  https://github.com/nodeca/pako/blob/main/LICENSE
-  */
-
-exceljs/dist/exceljs.min.js:
-  /*! ExcelJS 19-10-2023 */
-  /*!
-   * The buffer module from node.js, for the browser.
-   *
-   * @author   Feross Aboukhadijeh <https://feross.org>
-   * @license  MIT
-   */
-  /*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh <https://feross.org/opensource> */
-  /*!
-  
-  JSZip v3.10.1 - A JavaScript class for generating and reading zip files
-  <http://stuartk.com/jszip>
-  
-  (c) 2009-2016 Stuart Knightley <stuart [at] stuartk.com>
-  Dual licenced under the MIT license or GPLv3. See https://raw.github.com/Stuk/jszip/main/LICENSE.markdown.
-  
-  JSZip uses the library pako released under the MIT license :
-  https://github.com/nodeca/pako/blob/main/LICENSE
-  */
-  /*! safe-buffer. MIT License. Feross Aboukhadijeh <https://feross.org/opensource> */
-  /**
-   * Character classes and associated utilities for the 5th edition of XML 1.0.
-   *
-   * @author Louis-Dominique Dubeau
-   * @license MIT
-   * @copyright Louis-Dominique Dubeau
-   */
-  /**
-   * Character classes and associated utilities for the 2nd edition of XML 1.1.
-   *
-   * @author Louis-Dominique Dubeau
-   * @license MIT
-   * @copyright Louis-Dominique Dubeau
-   */
-  /**
-   * Character class utilities for XML NS 1.0 edition 3.
-   *
-   * @author Louis-Dominique Dubeau
-   * @license MIT
-   * @copyright Louis-Dominique Dubeau
    */
 
 react-is/cjs/react-is.production.min.js:
@@ -564,3 +423,156 @@ lucide-react/dist/esm/lucide-react.js:
    * This source code is licensed under the ISC license.
    * See the LICENSE file in the root directory of this source tree.
    */
+
+
+Bundled license information:
+
+@antv/gpt-vis/dist/esm/vis-wrapper/index.js:
+@antv/gpt-vis/dist/esm/vis/indented-tree/index.js:
+  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
+
+comlink/dist/esm/comlink.js:
+  /**
+   * @license
+   * Copyright 2019 Google LLC
+   * SPDX-License-Identifier: Apache-2.0
+   */
+
+
+Bundled license information:
+
+html2canvas/dist/html2canvas.js:
+  /*!
+   * html2canvas 1.4.1 <https://html2canvas.hertzen.com>
+   * Copyright (c) 2022 Niklas von Hertzen <https://hertzen.com>
+   * Released under MIT License
+   */
+  /*! *****************************************************************************
+      Copyright (c) Microsoft Corporation.
+  
+      Permission to use, copy, modify, and/or distribute this software for any
+      purpose with or without fee is hereby granted.
+  
+      THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+      REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+      AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+      INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+      LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+      OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+      PERFORMANCE OF THIS SOFTWARE.
+      ***************************************************************************** */
+
+@antv/g-math/dist/index.esm.js:
+  /*!
+   * @antv/g-math
+   * @description Geometry util
+   * @version 3.1.0
+   * @date 12/22/2025, 3:02:36 AM
+   * @author AntVis
+   * @docs https://g.antv.antgroup.com/
+   */
+
+@babel/runtime/helpers/esm/regenerator.js:
+  /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */
+
+@antv/g-lite/dist/index.esm.js:
+  /*!
+   * @antv/g-lite
+   * @description A core module for rendering engine implements DOM API.
+   * @version 2.7.3
+   * @date 12/1/2026, 12:41:15 PM
+   * @author AntVis
+   * @docs https://g.antv.antgroup.com/
+   */
+
+@antv/g/dist/index.esm.js:
+  /*!
+   * @antv/g
+   * @description A core module for rendering engine implements DOM API.
+   * @version 6.3.4
+   * @date 12/1/2026, 12:41:27 PM
+   * @author AntVis
+   * @docs https://g.antv.antgroup.com/
+   */
+
+@antv/g-canvas/dist/index.esm.js:
+  /*!
+   * @antv/g-canvas
+   * @description A renderer implemented by Canvas 2D API
+   * @version 2.2.3
+   * @date 12/1/2026, 12:41:37 PM
+   * @author AntVis
+   * @docs https://g.antv.antgroup.com/
+   */
+
+@antv/g-plugin-dragndrop/dist/index.esm.js:
+  /*!
+   * @antv/g-plugin-dragndrop
+   * @description A G plugin for Drag n Drop implemented with PointerEvents
+   * @version 2.1.4
+   * @date 12/1/2026, 12:42:11 PM
+   * @author AntVis
+   * @docs https://g.antv.antgroup.com/
+   */
+
+
+Bundled license information:
+
+exceljs/dist/exceljs.min.js:
+  /*! ExcelJS 19-10-2023 */
+  /*!
+   * The buffer module from node.js, for the browser.
+   *
+   * @author   Feross Aboukhadijeh <https://feross.org>
+   * @license  MIT
+   */
+  /*! ieee754. BSD-3-Clause License. Feross Aboukhadijeh <https://feross.org/opensource> */
+  /*!
+  
+  JSZip v3.10.1 - A JavaScript class for generating and reading zip files
+  <http://stuartk.com/jszip>
+  
+  (c) 2009-2016 Stuart Knightley <stuart [at] stuartk.com>
+  Dual licenced under the MIT license or GPLv3. See https://raw.github.com/Stuk/jszip/main/LICENSE.markdown.
+  
+  JSZip uses the library pako released under the MIT license :
+  https://github.com/nodeca/pako/blob/main/LICENSE
+  */
+  /*! safe-buffer. MIT License. Feross Aboukhadijeh <https://feross.org/opensource> */
+  /**
+   * Character classes and associated utilities for the 5th edition of XML 1.0.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+  /**
+   * Character classes and associated utilities for the 2nd edition of XML 1.1.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+  /**
+   * Character class utilities for XML NS 1.0 edition 3.
+   *
+   * @author Louis-Dominique Dubeau
+   * @license MIT
+   * @copyright Louis-Dominique Dubeau
+   */
+
+
+Bundled license information:
+
+jszip/dist/jszip.min.js:
+  /*!
+  
+  JSZip v3.10.2 - A JavaScript class for generating and reading zip files
+  <http://stuartk.com/jszip>
+  
+  (c) 2009-2016 Stuart Knightley <stuart [at] stuartk.com>
+  Dual licenced under the MIT license or GPLv3. See https://raw.github.com/Stuk/jszip/main/LICENSE.markdown.
+  
+  JSZip uses the library pako released under the MIT license :
+  https://github.com/nodeca/pako/blob/main/LICENSE
+  */
