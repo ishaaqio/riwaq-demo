@@ -873,28 +873,44 @@ lucide-react/dist/esm/createLucideIcon.js:
 lucide-react/dist/esm/icons/arrow-down.js:
 lucide-react/dist/esm/icons/arrow-up-down.js:
 lucide-react/dist/esm/icons/arrow-up.js:
+lucide-react/dist/esm/icons/book-open.js:
+lucide-react/dist/esm/icons/briefcase-business.js:
+lucide-react/dist/esm/icons/calendar-clock.js:
 lucide-react/dist/esm/icons/calendar-days.js:
+lucide-react/dist/esm/icons/calendar-range.js:
+lucide-react/dist/esm/icons/chart-column.js:
 lucide-react/dist/esm/icons/chevron-down.js:
 lucide-react/dist/esm/icons/chevron-up.js:
+lucide-react/dist/esm/icons/circle-check.js:
 lucide-react/dist/esm/icons/clipboard-check.js:
+lucide-react/dist/esm/icons/columns-3.js:
+lucide-react/dist/esm/icons/copy.js:
+lucide-react/dist/esm/icons/eye.js:
 lucide-react/dist/esm/icons/file-pen-line.js:
 lucide-react/dist/esm/icons/filter.js:
+lucide-react/dist/esm/icons/graduation-cap.js:
 lucide-react/dist/esm/icons/link-2.js:
+lucide-react/dist/esm/icons/list-filter.js:
 lucide-react/dist/esm/icons/play.js:
 lucide-react/dist/esm/icons/plus.js:
+lucide-react/dist/esm/icons/redo-2.js:
 lucide-react/dist/esm/icons/rotate-ccw.js:
 lucide-react/dist/esm/icons/save.js:
 lucide-react/dist/esm/icons/shield-check.js:
+lucide-react/dist/esm/icons/undo-2.js:
+lucide-react/dist/esm/icons/users.js:
 lucide-react/dist/esm/icons/activity.js:
 lucide-react/dist/esm/icons/alarm-clock.js:
 lucide-react/dist/esm/icons/archive.js:
+lucide-react/dist/esm/icons/arrow-left-right.js:
+lucide-react/dist/esm/icons/arrow-up-left.js:
+lucide-react/dist/esm/icons/arrow-up-right.js:
 lucide-react/dist/esm/icons/bell.js:
 lucide-react/dist/esm/icons/book-open-check.js:
-lucide-react/dist/esm/icons/book-open.js:
+lucide-react/dist/esm/icons/bookmark.js:
 lucide-react/dist/esm/icons/bus-front.js:
 lucide-react/dist/esm/icons/calendar-check-2.js:
-lucide-react/dist/esm/icons/calendar-clock.js:
-lucide-react/dist/esm/icons/calendar-range.js:
+lucide-react/dist/esm/icons/calendar-plus.js:
 lucide-react/dist/esm/icons/chart-column-increasing.js:
 lucide-react/dist/esm/icons/chart-no-axes-combined.js:
 lucide-react/dist/esm/icons/check-check.js:
@@ -906,10 +922,9 @@ lucide-react/dist/esm/icons/clock-3.js:
 lucide-react/dist/esm/icons/contact-round.js:
 lucide-react/dist/esm/icons/download.js:
 lucide-react/dist/esm/icons/earth.js:
-lucide-react/dist/esm/icons/eye.js:
+lucide-react/dist/esm/icons/file-down.js:
 lucide-react/dist/esm/icons/files.js:
 lucide-react/dist/esm/icons/flask-conical.js:
-lucide-react/dist/esm/icons/graduation-cap.js:
 lucide-react/dist/esm/icons/grip-vertical.js:
 lucide-react/dist/esm/icons/hand-heart.js:
 lucide-react/dist/esm/icons/heart-handshake.js:
@@ -918,6 +933,7 @@ lucide-react/dist/esm/icons/inbox.js:
 lucide-react/dist/esm/icons/key-round.js:
 lucide-react/dist/esm/icons/layers.js:
 lucide-react/dist/esm/icons/layout-dashboard.js:
+lucide-react/dist/esm/icons/layout-grid.js:
 lucide-react/dist/esm/icons/mail.js:
 lucide-react/dist/esm/icons/megaphone.js:
 lucide-react/dist/esm/icons/menu.js:
@@ -926,6 +942,7 @@ lucide-react/dist/esm/icons/minus.js:
 lucide-react/dist/esm/icons/panel-right-close.js:
 lucide-react/dist/esm/icons/panel-right-open.js:
 lucide-react/dist/esm/icons/pencil.js:
+lucide-react/dist/esm/icons/pin.js:
 lucide-react/dist/esm/icons/printer.js:
 lucide-react/dist/esm/icons/receipt-text.js:
 lucide-react/dist/esm/icons/school.js:
@@ -934,7 +951,10 @@ lucide-react/dist/esm/icons/search.js:
 lucide-react/dist/esm/icons/send.js:
 lucide-react/dist/esm/icons/settings.js:
 lucide-react/dist/esm/icons/sliders-horizontal.js:
+lucide-react/dist/esm/icons/sparkles.js:
 lucide-react/dist/esm/icons/star.js:
+lucide-react/dist/esm/icons/table-2.js:
+lucide-react/dist/esm/icons/table-properties.js:
 lucide-react/dist/esm/icons/user-round-check.js:
 lucide-react/dist/esm/icons/user-round-plus.js:
 lucide-react/dist/esm/icons/user-round-x.js:
@@ -1102,13 +1122,3 @@ jszip/dist/jszip.min.js:
   JSZip uses the library pako released under the MIT license :
   https://github.com/nodeca/pako/blob/main/LICENSE
   */
-
-
-Bundled license information:
-
-survey-core/survey-core.min.css:
-  /*!
-   * surveyjs - Survey JavaScript library v3.3.0
-   * Copyright (c) 2015-2026 Devsoft Baltic OÜ  - http://surveyjs.io/
-   * License: MIT (http://www.opensource.org/licenses/mit-license.php)
-   */
