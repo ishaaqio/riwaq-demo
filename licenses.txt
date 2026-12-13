@@ -1181,12 +1181,14 @@ lucide-react/dist/esm/icons/arrow-down-to-line.js:
 lucide-react/dist/esm/icons/arrow-left-right.js:
 lucide-react/dist/esm/icons/arrow-up-left.js:
 lucide-react/dist/esm/icons/bell.js:
+lucide-react/dist/esm/icons/book-marked.js:
 lucide-react/dist/esm/icons/book-open-check.js:
 lucide-react/dist/esm/icons/bookmark.js:
 lucide-react/dist/esm/icons/bus-front.js:
 lucide-react/dist/esm/icons/cable.js:
 lucide-react/dist/esm/icons/calendar-check-2.js:
 lucide-react/dist/esm/icons/calendar-plus.js:
+lucide-react/dist/esm/icons/chart-no-axes-column.js:
 lucide-react/dist/esm/icons/circle-help.js:
 lucide-react/dist/esm/icons/clipboard-list.js:
 lucide-react/dist/esm/icons/cloud.js:
@@ -1208,6 +1210,7 @@ lucide-react/dist/esm/icons/map-pin.js:
 lucide-react/dist/esm/icons/map-pinned.js:
 lucide-react/dist/esm/icons/menu.js:
 lucide-react/dist/esm/icons/message-square.js:
+lucide-react/dist/esm/icons/notebook-pen.js:
 lucide-react/dist/esm/icons/panel-right-close.js:
 lucide-react/dist/esm/icons/panel-right-open.js:
 lucide-react/dist/esm/icons/pin.js:
