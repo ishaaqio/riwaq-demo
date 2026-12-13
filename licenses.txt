@@ -1,3 +1,47 @@
+Copyright 2025 OpenAI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the “Software”), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MIT License
+
+Copyright (c) Tailwind Labs, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
 
                                  Apache License
                            Version 2.0, January 2004
@@ -1066,6 +1110,8 @@ lucide-react/dist/esm/icons/calendar-clock.js:
 lucide-react/dist/esm/icons/calendar-days.js:
 lucide-react/dist/esm/icons/calendar-range.js:
 lucide-react/dist/esm/icons/chart-column.js:
+lucide-react/dist/esm/icons/chart-no-axes-combined.js:
+lucide-react/dist/esm/icons/check-check.js:
 lucide-react/dist/esm/icons/check.js:
 lucide-react/dist/esm/icons/chevron-down.js:
 lucide-react/dist/esm/icons/chevron-left.js:
@@ -1090,6 +1136,7 @@ lucide-react/dist/esm/icons/history.js:
 lucide-react/dist/esm/icons/inbox.js:
 lucide-react/dist/esm/icons/layers.js:
 lucide-react/dist/esm/icons/layout-dashboard.js:
+lucide-react/dist/esm/icons/layout-grid.js:
 lucide-react/dist/esm/icons/link-2.js:
 lucide-react/dist/esm/icons/list-checks.js:
 lucide-react/dist/esm/icons/list-filter.js:
@@ -1139,8 +1186,6 @@ lucide-react/dist/esm/icons/bus-front.js:
 lucide-react/dist/esm/icons/calendar-check-2.js:
 lucide-react/dist/esm/icons/calendar-plus.js:
 lucide-react/dist/esm/icons/chart-column-increasing.js:
-lucide-react/dist/esm/icons/chart-no-axes-combined.js:
-lucide-react/dist/esm/icons/check-check.js:
 lucide-react/dist/esm/icons/circle-help.js:
 lucide-react/dist/esm/icons/clipboard-list.js:
 lucide-react/dist/esm/icons/cloud.js:
@@ -1153,7 +1198,6 @@ lucide-react/dist/esm/icons/hand-heart.js:
 lucide-react/dist/esm/icons/heart-handshake.js:
 lucide-react/dist/esm/icons/house.js:
 lucide-react/dist/esm/icons/key-round.js:
-lucide-react/dist/esm/icons/layout-grid.js:
 lucide-react/dist/esm/icons/mail.js:
 lucide-react/dist/esm/icons/megaphone.js:
 lucide-react/dist/esm/icons/menu.js:
@@ -1333,3 +1377,6 @@ html2canvas/dist/html2canvas.js:
    * @author AntVis
    * @docs https://g.antv.antgroup.com/
    */
+
+
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
