@@ -1187,7 +1187,6 @@ lucide-react/dist/esm/icons/bus-front.js:
 lucide-react/dist/esm/icons/cable.js:
 lucide-react/dist/esm/icons/calendar-check-2.js:
 lucide-react/dist/esm/icons/calendar-plus.js:
-lucide-react/dist/esm/icons/chart-no-axes-column.js:
 lucide-react/dist/esm/icons/circle-help.js:
 lucide-react/dist/esm/icons/clipboard-list.js:
 lucide-react/dist/esm/icons/cloud.js:
